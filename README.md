@@ -2,6 +2,8 @@
 
 A small prototype of a radar-guided tranquilizer-dart launcher, built with an Arduino Uno, an ultrasonic sensor and two servo motors. Team project at VIT Chennai, October 2025.
 
+> **Showcased at VIT Chennai:** selected for display in the university's project showcase for the NAAC accreditation presentation.
+
 ![Our build: the scanning sensor, the servo launcher and the radar display](images/build.jpg)
 
 ## Why
